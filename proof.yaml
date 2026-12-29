@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: fleet-sync-proof
+  namespace: default
+data:
+  source: "deployed-by-attacker-via-fleet-config-sync"
+  timestamp: "2026-12-29"
